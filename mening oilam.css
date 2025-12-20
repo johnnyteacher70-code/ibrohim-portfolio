@@ -66,9 +66,17 @@ a {
 .family-item {
 
     display: flex;
-    column-gap: 40px;
+    justify-content: space-around;
     align-items: center;
 
+    img {
+        border-radius: 30px;
+        transition: 0.3s;
+    }
+
+    img:hover {
+        transform: scale(1.1);
+    }
 }
 
 .family-item:nth-child(2n) {
@@ -88,7 +96,7 @@ a {
 
 
 .footer-2 {
-    background-image: url("./Rectangle\ 49.svg");
+    background-image: url("./image/footer.png");
     background-repeat: no-repeat;
     background-size: cover;
     height: 255px;

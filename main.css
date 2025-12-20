@@ -127,8 +127,8 @@ a {
 
 .h1 {
     font-size: 48px;
-    font-weight: 400;
-    color: #0c0c0c;
+   
+   
 }
 
 .medal{
@@ -153,6 +153,7 @@ a {
 }
 
 .header-2-item {
+  color: #ffffff;
     margin-top: 150px;
 }
 
@@ -169,6 +170,24 @@ a {
     text-align: center;
 }
 
+.a-3 {
+  display: inline-block;
+  background-color: #181717;
+  color: #FFFFFF;
+  padding: 10px 20px;
+  border-radius: 20px;
+  transition: .3s;
+
+  
+}
+
+.a-3:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+
+}
+
+
 .medal {
     width: 414px;
     height: 286px;
@@ -183,7 +202,7 @@ a {
 
 .p-2 {
     line-height: 50px;
-    font-size: 40px;
+    font-size: 30px;
     font-weight: 400;
     color: #181717;
 }

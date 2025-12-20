@@ -181,3 +181,19 @@ box-shadow: 21px 20px 13px -6px rgba(7, 7, 7, 0.17);
   height: 151px;
   padding-block: 38px;
 }
+
+.asosiy-loyiha {
+  margin-inline: auto;
+  display: block;
+  width: max-content;
+  padding: 20px;
+  border: 1px solid black;
+  border-radius: 30px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+
+}
+.asosiy-loyiha:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
